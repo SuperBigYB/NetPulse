@@ -1,0 +1,22 @@
+build/
+dist/
+# 由 setup-env 克隆在本仓库内的 vcpkg（体积大，勿提交）
+vcpkg/
+# manifest 模式下 vcpkg install 的默认安装根目录（与 vcpkg.json 同目录）
+vcpkg_installed/
+out/
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+scripts/env-local.ps1
+scripts/env-local.sh
+web/node_modules/
+web/dist/
+android/.gradle/
+android/**/build/
+android/local.properties
+*.pcapng
+*.db
+.env
+.cache/
